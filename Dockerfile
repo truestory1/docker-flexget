@@ -1,5 +1,5 @@
 # TODO: add renovate label later
-ARG ALPINE_VER=3.24
+ARG ALPINE_VER=3.25
 
 # renovate: datasource=repology depName=alpine_3_24/libtorrent-rasterbar versioning=loose
 ARG LIBTORRENT_VER=2.0.13
